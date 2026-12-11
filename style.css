@@ -383,3 +383,6 @@ body.no-scroll { overflow: hidden; }
   display: inline-block; padding-bottom: 8px; margin-bottom: -2px;
   border-bottom: 3px solid var(--accent);
 }
+
+.logo-stack a { display: block; line-height: 0; }
+.logo-stack a:hover img { opacity: .88; }

@@ -13,7 +13,7 @@
   }
 
   // Tap / click a figure to view it full screen, with previous / next
-  var imgs = Array.prototype.slice.call(document.querySelectorAll('figure img, .logo-stack img.tps'));
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('figure img'));
   if (!imgs.length) return;
   var box = document.createElement('div');
   box.className = 'lightbox';
