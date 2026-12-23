@@ -386,3 +386,8 @@ body.no-scroll { overflow: hidden; }
 
 .logo-stack a { display: block; line-height: 0; }
 .logo-stack a:hover img { opacity: .88; }
+
+/* Full-width figure under a research card */
+.card .wide-figure { margin-top: 22px; }
+.card .wide-figure img { width: 100%; max-height: none; }
+.card .wide-figure figcaption { text-align: center; }
